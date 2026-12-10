@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="14dp"
+    android:background="#FFFFFF"
+    android:elevation="4dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="POPULAR RESTAURANT"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:textColor="#FC8019"
+        android:letterSpacing="0.08"
+        android:layout_marginBottom="7dp"/>
+
+    <TextView
+        android:id="@+id/tvRestaurantName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Biryani Junction"
+        android:textSize="19sp"
+        android:textStyle="bold"
+        android:textColor="#222222"/>
+
+    <TextView
+        android:id="@+id/tvCuisines"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Biryani, North Indian"
+        android:textSize="14sp"
+        android:textColor="#777777"
+        android:layout_marginTop="5dp"/>
+
+    <TextView
+        android:id="@+id/tvRestaurantInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⭐ 4.3  •  30 mins  •  ₹300 for two"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="#444444"
+        android:layout_marginTop="12dp"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#EEEEEE"
+        android:layout_marginTop="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EXPLORE MENU  →"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="#FC8019"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>

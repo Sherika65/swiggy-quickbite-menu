@@ -1,0 +1,671 @@
+{
+  "city": "Bengaluru",
+  "restaurants": [
+    {
+      "id": "rst_101",
+      "name": "Biryani Junction",
+      "cuisines": [
+        "Biryani",
+        "Mughlai",
+        "North Indian"
+      ],
+      "rating": 4.4,
+      "ratingCount": "5K+",
+      "deliveryTimeMins": "30-35",
+      "costForTwo": 400,
+      "area": "Koramangala",
+      "imageUrl": "https://images.unsplash.com/photo-1563379091339-03246963d96c?auto=format&fit=crop&w=900&q=80",
+      "isPureVeg": false,
+      "dishes": [
+        {
+          "id": "dsh_101_01",
+          "name": "Veg Dum Biryani",
+          "description": "Basmati rice slow-cooked with seasonal vegetables, mint and saffron. Served with raita.",
+          "pricePaise": 24900,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": 4.3,
+          "category": "Biryani",
+          "imageUrl": "https://images.unsplash.com/photo-1563379091339-03246963d96c?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_101_02",
+          "name": "Chicken 65",
+          "description": "Crispy, spicy fried chicken tossed with curry leaves and green chillies.",
+          "pricePaise": 19900,
+          "isVeg": false,
+          "isBestseller": false,
+          "rating": 4.1,
+          "category": "Starters",
+          "imageUrl": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_101_03",
+          "name": "Paneer Tikka",
+          "description": "Paneer cubes marinated with yoghurt and spices, grilled until smoky.",
+          "pricePaise": 21900,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": 4.5,
+          "category": "Starters",
+          "imageUrl": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_101_04",
+          "name": "Chicken Dum Biryani",
+          "description": "Aromatic basmati rice layered with spiced chicken and slow-cooked dum masala.",
+          "pricePaise": 29900,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": 4.6,
+          "category": "Biryani",
+          "imageUrl": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_101_05",
+          "name": "Dal Makhani",
+          "description": "Slow-cooked black lentils simmered with butter and mild spices.",
+          "pricePaise": 17900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.2,
+          "category": "Main Course",
+          "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_101_06",
+          "name": "Gulab Jamun",
+          "description": "Soft milk-solid dumplings soaked in cardamom sugar syrup.",
+          "pricePaise": 9900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.4,
+          "category": "Desserts",
+          "imageUrl": "https://images.unsplash.com/photo-1666190092159-4b5a1b1c7f6d?auto=format&fit=crop&w=700&q=80"
+        }
+      ]
+    },
+    {
+      "id": "rst_102",
+      "name": "Udupi Tiffin House",
+      "cuisines": [
+        "South Indian",
+        "Breakfast"
+      ],
+      "rating": 4.6,
+      "ratingCount": "10K+",
+      "deliveryTimeMins": "20-25",
+      "costForTwo": 250,
+      "area": "Jayanagar",
+      "imageUrl": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=900&q=80",
+      "isPureVeg": true,
+      "dishes": [
+        {
+          "id": "dsh_102_01",
+          "name": "Masala Dosa",
+          "description": "Crisp rice-lentil crepe with spiced potato filling, sambar and chutney.",
+          "pricePaise": 9000,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": 4.7,
+          "category": "Dosa",
+          "imageUrl": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_102_02",
+          "name": "Idli Sambar",
+          "description": "Soft steamed rice cakes served with lentil sambar and coconut chutney.",
+          "pricePaise": 6000,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": 4.5,
+          "category": "Breakfast",
+          "imageUrl": "https://images.unsplash.com/photo-1589301760014-d929f3979uu?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_102_03",
+          "name": "Medu Vada",
+          "description": "Crispy lentil doughnuts served with sambar and chutney.",
+          "pricePaise": 7000,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.3,
+          "category": "Breakfast",
+          "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_102_04",
+          "name": "Podi Idli",
+          "description": "Mini idlis tossed in aromatic spiced lentil powder and ghee.",
+          "pricePaise": 8500,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.4,
+          "category": "Breakfast",
+          "imageUrl": "https://images.unsplash.com/photo-1589301760014-d929f3979uu?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_102_05",
+          "name": "Paneer Dosa",
+          "description": "Golden dosa filled with a mildly spiced paneer mixture.",
+          "pricePaise": 13000,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.2,
+          "category": "Dosa",
+          "imageUrl": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_102_06",
+          "name": "Filter Coffee",
+          "description": "Traditional South Indian filter coffee with milk.",
+          "pricePaise": 4500,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.6,
+          "category": "Beverages",
+          "imageUrl": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=80"
+        }
+      ]
+    },
+    {
+      "id": "rst_103",
+      "name": "Spice Route Kitchen",
+      "cuisines": [
+        "North Indian",
+        "Chinese"
+      ],
+      "rating": 4.2,
+      "ratingCount": "3K+",
+      "deliveryTimeMins": "35-40",
+      "costForTwo": 500,
+      "area": "Indiranagar",
+      "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "isPureVeg": false,
+      "dishes": [
+        {
+          "id": "dsh_103_01",
+          "name": "Shahi Paneer",
+          "description": "Paneer in a rich tomato, cashew and cream gravy.",
+          "pricePaise": 23900,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": 4.4,
+          "category": "Main Course",
+          "imageUrl": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_103_02",
+          "name": "Butter Chicken",
+          "description": "Tandoori chicken pieces in a buttery tomato gravy.",
+          "pricePaise": 28900,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": 4.6,
+          "category": "Main Course",
+          "imageUrl": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_103_03",
+          "name": "Veg Hakka Noodles",
+          "description": "Stir-fried noodles with crunchy vegetables and sauces.",
+          "pricePaise": 16900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.1,
+          "category": "Chinese",
+          "imageUrl": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_103_04",
+          "name": "Chilli Chicken",
+          "description": "Chicken tossed with peppers, onions and Indo-Chinese sauce.",
+          "pricePaise": 21900,
+          "isVeg": false,
+          "isBestseller": false,
+          "rating": 4.2,
+          "category": "Chinese",
+          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_103_05",
+          "name": "Jeera Rice",
+          "description": "Steamed basmati rice tempered with cumin.",
+          "pricePaise": 12900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.0,
+          "category": "Rice",
+          "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_103_06",
+          "name": "Chicken Tikka",
+          "description": "Boneless chicken marinated in spices and grilled.",
+          "pricePaise": 24900,
+          "isVeg": false,
+          "isBestseller": false,
+          "rating": 4.5,
+          "category": "Starters",
+          "imageUrl": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=700&q=80"
+        }
+      ]
+    },
+    {
+      "id": "rst_104",
+      "name": "Green Leaf Pure Veg",
+      "cuisines": [
+        "South Indian",
+        "North Indian"
+      ],
+      "rating": 4.7,
+      "ratingCount": "8K+",
+      "deliveryTimeMins": "25-30",
+      "costForTwo": 300,
+      "area": "HSR Layout",
+      "imageUrl": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=900&q=80",
+      "isPureVeg": true,
+      "dishes": [
+        {
+          "id": "dsh_104_01",
+          "name": "Paneer Butter Masala",
+          "description": "Paneer cubes in a creamy tomato and butter gravy.",
+          "pricePaise": 22900,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": 4.6,
+          "category": "Main Course",
+          "imageUrl": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_104_02",
+          "name": "Veg Pulao",
+          "description": "Fragrant rice cooked with seasonal vegetables and whole spices.",
+          "pricePaise": 15900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.2,
+          "category": "Rice",
+          "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_104_03",
+          "name": "Gobi Manchurian",
+          "description": "Crispy cauliflower tossed in a tangy Indo-Chinese sauce.",
+          "pricePaise": 14900,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": 4.5,
+          "category": "Starters",
+          "imageUrl": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_104_04",
+          "name": "Dal Tadka",
+          "description": "Yellow lentils tempered with cumin, garlic and spices.",
+          "pricePaise": 13900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.3,
+          "category": "Main Course",
+          "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_104_05",
+          "name": "Veg Fried Rice",
+          "description": "Rice stir-fried with vegetables and mild sauces.",
+          "pricePaise": 14900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.1,
+          "category": "Rice",
+          "imageUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_104_06",
+          "name": "Rasgulla",
+          "description": "Soft cottage-cheese balls in light sugar syrup.",
+          "pricePaise": 8000,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.4,
+          "category": "Desserts",
+          "imageUrl": "https://images.unsplash.com/photo-1666190092159-4b5a1b1c7f6d?auto=format&fit=crop&w=700&q=80"
+        }
+      ]
+    },
+    {
+      "id": "rst_105",
+      "name": "Coastal Curry House",
+      "cuisines": [
+        "Coastal",
+        "Seafood",
+        "South Indian"
+      ],
+      "rating": 4.3,
+      "ratingCount": "4K+",
+      "deliveryTimeMins": "40-45",
+      "costForTwo": 550,
+      "area": "Marathahalli",
+      "imageUrl": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=900&q=80",
+      "isPureVeg": false,
+      "dishes": [
+        {
+          "id": "dsh_105_01",
+          "name": "Fish Curry Rice",
+          "description": "Coastal-style fish curry served with steamed rice.",
+          "pricePaise": 27900,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": 4.5,
+          "category": "Seafood",
+          "imageUrl": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_105_02",
+          "name": "Prawn Masala",
+          "description": "Prawns cooked with coastal spices, onion and tomato.",
+          "pricePaise": 32900,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": 4.6,
+          "category": "Seafood",
+          "imageUrl": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_105_03",
+          "name": "Egg Roast",
+          "description": "Boiled eggs coated in a peppery onion masala.",
+          "pricePaise": 14900,
+          "isVeg": false,
+          "isBestseller": false,
+          "rating": 4.1,
+          "category": "Main Course",
+          "imageUrl": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_105_04",
+          "name": "Appam",
+          "description": "Soft, lacy rice hoppers with a fluffy centre.",
+          "pricePaise": 8000,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.3,
+          "category": "Breads",
+          "imageUrl": "https://images.unsplash.com/photo-1596450514735-111a2fe02935?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_105_05",
+          "name": "Veg Stew",
+          "description": "Vegetables simmered in a mild coconut milk gravy.",
+          "pricePaise": 16900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.2,
+          "category": "Main Course",
+          "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_105_06",
+          "name": "Chicken Ghee Roast",
+          "description": "Chicken roasted with ghee and a bold coastal spice blend.",
+          "pricePaise": 26900,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": 4.5,
+          "category": "Starters",
+          "imageUrl": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80"
+        }
+      ]
+    },
+    {
+      "id": "rst_106",
+      "name": "Wok Express",
+      "cuisines": [
+        "Chinese",
+        "Asian"
+      ],
+      "rating": 4.1,
+      "ratingCount": "2K+",
+      "deliveryTimeMins": "25-30",
+      "costForTwo": 350,
+      "area": "Whitefield",
+      "imageUrl": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+      "isPureVeg": false,
+      "dishes": [
+        {
+          "id": "dsh_106_01",
+          "name": "Veg Manchurian",
+          "description": "Vegetable dumplings tossed in a savoury Indo-Chinese sauce.",
+          "pricePaise": 15900,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": 4.2,
+          "category": "Starters",
+          "imageUrl": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_106_02",
+          "name": "Chicken Fried Rice",
+          "description": "Wok-tossed rice with chicken, egg and vegetables.",
+          "pricePaise": 19900,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": 4.3,
+          "category": "Rice",
+          "imageUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_106_03",
+          "name": "Paneer Chilli",
+          "description": "Paneer tossed with peppers, onions and spicy sauce.",
+          "pricePaise": 18900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.1,
+          "category": "Starters",
+          "imageUrl": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_106_04",
+          "name": "Chicken Noodles",
+          "description": "Stir-fried noodles with chicken and crunchy vegetables.",
+          "pricePaise": 20900,
+          "isVeg": false,
+          "isBestseller": false,
+          "rating": 4.0,
+          "category": "Noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_106_05",
+          "name": "Schezwan Rice",
+          "description": "Spicy fried rice with vegetables and Schezwan sauce.",
+          "pricePaise": 16900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.2,
+          "category": "Rice",
+          "imageUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_106_06",
+          "name": "Spring Rolls",
+          "description": "Crispy rolls filled with seasoned vegetables.",
+          "pricePaise": 12900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.0,
+          "category": "Starters",
+          "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+        }
+      ]
+    },
+    {
+      "id": "rst_107",
+      "name": "The Pizza Corner",
+      "cuisines": [
+        "Italian",
+        "Pizza"
+      ],
+      "rating": 4.0,
+      "ratingCount": "6K+",
+      "deliveryTimeMins": "30-35",
+      "costForTwo": 450,
+      "area": "BTM Layout",
+      "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+      "isPureVeg": false,
+      "dishes": [
+        {
+          "id": "dsh_107_01",
+          "name": "Margherita Pizza",
+          "description": "Classic pizza topped with mozzarella, basil and tomato sauce.",
+          "pricePaise": 19900,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": 4.4,
+          "category": "Pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_107_02",
+          "name": "Farmhouse Pizza",
+          "description": "Pizza topped with onion, capsicum, tomato and mushrooms.",
+          "pricePaise": 27900,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": 4.5,
+          "category": "Pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_107_03",
+          "name": "Chicken Tikka Pizza",
+          "description": "Pizza topped with chicken tikka, onion and cheese.",
+          "pricePaise": 29900,
+          "isVeg": false,
+          "isBestseller": false,
+          "rating": 4.3,
+          "category": "Pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_107_04",
+          "name": "Garlic Bread",
+          "description": "Toasted bread with garlic butter and herbs.",
+          "pricePaise": 11900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.1,
+          "category": "Sides",
+          "imageUrl": "https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_107_05",
+          "name": "Pasta Alfredo",
+          "description": "Pasta tossed in a creamy white sauce.",
+          "pricePaise": 21900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.2,
+          "category": "Pasta",
+          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_107_06",
+          "name": "BBQ Chicken Wings",
+          "description": "Chicken wings coated in smoky barbecue sauce.",
+          "pricePaise": 22900,
+          "isVeg": false,
+          "isBestseller": false,
+          "rating": 4.2,
+          "category": "Sides",
+          "imageUrl": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=700&q=80"
+        }
+      ]
+    },
+    {
+      "id": "rst_108",
+      "name": "Momo Street",
+      "cuisines": [
+        "Tibetan",
+        "Street Food"
+      ],
+      "rating": 4.5,
+      "ratingCount": "7K+",
+      "deliveryTimeMins": "20-25",
+      "costForTwo": 280,
+      "area": "Rajajinagar",
+      "imageUrl": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "isPureVeg": false,
+      "dishes": [
+        {
+          "id": "dsh_108_01",
+          "name": "Veg Steamed Momos",
+          "description": "Steamed dumplings filled with seasoned vegetables.",
+          "pricePaise": 11900,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": 4.5,
+          "category": "Momos",
+          "imageUrl": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_108_02",
+          "name": "Chicken Steamed Momos",
+          "description": "Steamed dumplings filled with juicy minced chicken.",
+          "pricePaise": 13900,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": 4.6,
+          "category": "Momos",
+          "imageUrl": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_108_03",
+          "name": "Paneer Fried Momos",
+          "description": "Crispy fried dumplings stuffed with spiced paneer.",
+          "pricePaise": 14900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.3,
+          "category": "Momos",
+          "imageUrl": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_108_04",
+          "name": "Chicken Kothey Momos",
+          "description": "Pan-fried chicken dumplings with a spicy dip.",
+          "pricePaise": 15900,
+          "isVeg": false,
+          "isBestseller": false,
+          "rating": 4.4,
+          "category": "Momos",
+          "imageUrl": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_108_05",
+          "name": "Veg Thukpa",
+          "description": "Warm noodle soup with vegetables and herbs.",
+          "pricePaise": 16900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.2,
+          "category": "Noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": "dsh_108_06",
+          "name": "Chocolate Momos",
+          "description": "Sweet dumplings with a chocolate filling.",
+          "pricePaise": 12900,
+          "isVeg": true,
+          "isBestseller": false,
+          "rating": 4.1,
+          "category": "Desserts",
+          "imageUrl": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=80"
+        }
+      ]
+    }
+  ]
+}

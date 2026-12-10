@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="14dp"
+    android:background="#FFFFFF"
+    android:elevation="3dp">
+
+    <TextView
+        android:id="@+id/tvDishBestseller"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BESTSELLER"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:textColor="#FC8019"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvDishName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chicken Biryani"
+        android:textSize="19sp"
+        android:textStyle="bold"
+        android:textColor="#222222"/>
+
+    <TextView
+        android:id="@+id/tvDishType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Non-Veg"
+        android:textSize="13sp"
+        android:textColor="#D32F2F"
+        android:layout_marginTop="5dp"/>
+
+    <TextView
+        android:id="@+id/tvDishDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Delicious and flavourful biryani"
+        android:textSize="14sp"
+        android:textColor="#777777"
+        android:layout_marginTop="7dp"/>
+
+    <TextView
+        android:id="@+id/tvDishRating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⭐ 4.5"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="#388E3C"
+        android:layout_marginTop="9dp"/>
+
+    <TextView
+        android:id="@+id/tvDishPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="₹199"
+        android:textSize="19sp"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:layout_marginTop="9dp"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#EEEEEE"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="10dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/btnFavorite"
+            android:layout_width="0dp"
+            android:layout_height="46dp"
+            android:layout_weight="1"
+            android:text="♡ Favourite"
+            android:textAllCaps="false"
+            android:textSize="12sp"
+            android:textColor="#FC8019"
+            android:backgroundTint="#FFF0E3"
+            android:minWidth="0dp"/>
+
+        <Button
+            android:id="@+id/btnAddToCart"
+            android:layout_width="0dp"
+            android:layout_height="46dp"
+            android:layout_weight="1"
+            android:layout_marginStart="10dp"
+            android:text="ADD TO CART"
+            android:textAllCaps="false"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FC8019"
+            android:minWidth="0dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>
